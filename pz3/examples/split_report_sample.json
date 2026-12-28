@@ -1,0 +1,100 @@
+{
+  "algorithm": "group-by-unit (+склейка выездов с общими изображениями) → принудительное размещение крупных выездов → жёсткое разведение дефицитных культур → жадность по дефициту → локальный поиск (переносы и обмены)",
+  "checks": {
+    "no_image_leakage": true,
+    "no_unit_leakage": true,
+    "objects_total_preserved": true,
+    "required_crops_covered": true,
+    "shares_within_tolerance": true
+  },
+  "coverage": {
+    "crops_below_three_units": [
+      {
+        "crop": "barley_spike",
+        "units": 2
+      },
+      {
+        "crop": "borage",
+        "units": 1
+      },
+      {
+        "crop": "buckwheat_seed_cluster",
+        "units": 1
+      },
+      {
+        "crop": "canadian_fleabane",
+        "units": 2
+      },
+      {
+        "crop": "common_cocklebur",
+        "units": 2
+      },
+      {
+        "crop": "common_groundsel",
+        "units": 2
+      },
+      {
+        "crop": "common_mallow",
+        "units": 2
+      },
+      {
+        "crop": "corn_spurrey",
+        "units": 2
+      },
+      {
+        "crop": "ladys_thumb",
+        "units": 2
+      },
+      {
+        "crop": "leafy_spurge",
+        "units": 1
+      },
+      {
+        "crop": "maize",
+        "units": 1
+      },
+      {
+        "crop": "oat_panicle",
+        "units": 1
+      },
+      {
+        "crop": "pale_persicaria",
+        "units": 1
+      },
+      {
+        "crop": "sugar_beet",
+        "units": 2
+      },
+      {
+        "crop": "sun_spurge",
+        "units": 1
+      },
+      {
+        "crop": "tufted_vetch",
+        "units": 1
+      },
+      {
+        "crop": "wormwood",
+        "units": 2
+      }
+    ],
+    "required_crops_covered": 59,
+    "required_crops_total": 59,
+    "uncovered_classes": [
+      {
+        "class": "crop__barley@grain_filling",
+        "reason": "не удалось разместить во всех трёх выборках при допуске ±3.0 п.п.",
+        "splits": [
+          "test",
+          "train"
+        ],
+        "units": 3
+      },
+      {
+        "class": "crop__barley@heading_flowering",
+        "reason": "не удалось разместить во всех трёх выборках при допуске ±3.0 п.п.",
+        "splits": [
+          "test",
+          "train"
+        ],
+        "units": 4

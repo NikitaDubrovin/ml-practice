@@ -1,0 +1,27 @@
+# Виртуальное окружение
+.venv/
+venv/
+
+# Исходные данные (НЕ КОММИТИМ)
+data/
+
+# Результаты прогонов и парсинга (НЕ КОММИТИМ)
+out/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Переменные окружения и ключи API
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
